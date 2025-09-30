@@ -1,0 +1,738 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6189BA47C89DF6AD12EF95D0 /* Pods_learnApp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E370E53C83BF9998B02819D7 /* Pods_learnApp.framework */; };
+		6FA8EB51C55E536E6FB89499 /* Pods_learnAppTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 32321BB4B8886E6CFFE1EC4C /* Pods_learnAppTests.framework */; };
+		8DFFFABC3BC4ED22AE6985BA /* Pods_learnApp_learnAppUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 318D9235DD30A9ACEEE31B70 /* Pods_learnApp_learnAppUITests.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		EFFCC8E32E7D37DE004D4830 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EFFCC8BF2E7D37DB004D4830 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EFFCC8C62E7D37DB004D4830;
+			remoteInfo = learnApp;
+		};
+		EFFCC8ED2E7D37DE004D4830 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EFFCC8BF2E7D37DB004D4830 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EFFCC8C62E7D37DB004D4830;
+			remoteInfo = learnApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		EFD129042E84F7E9005C00D0 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		22C2F668190EBD5773154913 /* Pods-learnAppTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-learnAppTests.release.xcconfig"; path = "Target Support Files/Pods-learnAppTests/Pods-learnAppTests.release.xcconfig"; sourceTree = "<group>"; };
+		2EF5F8AA012AAEA04C295ACA /* Pods-learnApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-learnApp.debug.xcconfig"; path = "Target Support Files/Pods-learnApp/Pods-learnApp.debug.xcconfig"; sourceTree = "<group>"; };
+		318D9235DD30A9ACEEE31B70 /* Pods_learnApp_learnAppUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_learnApp_learnAppUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		32321BB4B8886E6CFFE1EC4C /* Pods_learnAppTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_learnAppTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		7843F56329A8FC6B9941ADBE /* Pods-learnApp-learnAppUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-learnApp-learnAppUITests.debug.xcconfig"; path = "Target Support Files/Pods-learnApp-learnAppUITests/Pods-learnApp-learnAppUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		C0976354F0FB5E3986B9551E /* Pods-learnApp-learnAppUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-learnApp-learnAppUITests.release.xcconfig"; path = "Target Support Files/Pods-learnApp-learnAppUITests/Pods-learnApp-learnAppUITests.release.xcconfig"; sourceTree = "<group>"; };
+		D7C24A74ED037D1074D25D7A /* Pods-learnAppTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-learnAppTests.debug.xcconfig"; path = "Target Support Files/Pods-learnAppTests/Pods-learnAppTests.debug.xcconfig"; sourceTree = "<group>"; };
+		E370E53C83BF9998B02819D7 /* Pods_learnApp.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_learnApp.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		EFFCC8C72E7D37DB004D4830 /* learnApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = learnApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EFFCC8E22E7D37DE004D4830 /* learnAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = learnAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EFFCC8EC2E7D37DE004D4830 /* learnAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = learnAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FF8EE8C87148E4D44C46E30E /* Pods-learnApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-learnApp.release.xcconfig"; path = "Target Support Files/Pods-learnApp/Pods-learnApp.release.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		EFFCC8F42E7D37DE004D4830 /* Exceptions for "learnApp" folder in "learnApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = EFFCC8C62E7D37DB004D4830 /* learnApp */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		EFFCC8C92E7D37DB004D4830 /* learnApp */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				EFFCC8F42E7D37DE004D4830 /* Exceptions for "learnApp" folder in "learnApp" target */,
+			);
+			path = learnApp;
+			sourceTree = "<group>";
+		};
+		EFFCC8E52E7D37DE004D4830 /* learnAppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = learnAppTests;
+			sourceTree = "<group>";
+		};
+		EFFCC8EF2E7D37DE004D4830 /* learnAppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = learnAppUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EFFCC8C42E7D37DB004D4830 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6189BA47C89DF6AD12EF95D0 /* Pods_learnApp.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EFFCC8DF2E7D37DE004D4830 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6FA8EB51C55E536E6FB89499 /* Pods_learnAppTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EFFCC8E92E7D37DE004D4830 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8DFFFABC3BC4ED22AE6985BA /* Pods_learnApp_learnAppUITests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B134F77804559BE5BF8C9A35 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				2EF5F8AA012AAEA04C295ACA /* Pods-learnApp.debug.xcconfig */,
+				FF8EE8C87148E4D44C46E30E /* Pods-learnApp.release.xcconfig */,
+				7843F56329A8FC6B9941ADBE /* Pods-learnApp-learnAppUITests.debug.xcconfig */,
+				C0976354F0FB5E3986B9551E /* Pods-learnApp-learnAppUITests.release.xcconfig */,
+				D7C24A74ED037D1074D25D7A /* Pods-learnAppTests.debug.xcconfig */,
+				22C2F668190EBD5773154913 /* Pods-learnAppTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		B6FB29E38A4F8874123DC70A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E370E53C83BF9998B02819D7 /* Pods_learnApp.framework */,
+				318D9235DD30A9ACEEE31B70 /* Pods_learnApp_learnAppUITests.framework */,
+				32321BB4B8886E6CFFE1EC4C /* Pods_learnAppTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		EFFCC8BE2E7D37DB004D4830 = {
+			isa = PBXGroup;
+			children = (
+				EFFCC8C92E7D37DB004D4830 /* learnApp */,
+				EFFCC8E52E7D37DE004D4830 /* learnAppTests */,
+				EFFCC8EF2E7D37DE004D4830 /* learnAppUITests */,
+				EFFCC8C82E7D37DB004D4830 /* Products */,
+				B134F77804559BE5BF8C9A35 /* Pods */,
+				B6FB29E38A4F8874123DC70A /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		EFFCC8C82E7D37DB004D4830 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EFFCC8C72E7D37DB004D4830 /* learnApp.app */,
+				EFFCC8E22E7D37DE004D4830 /* learnAppTests.xctest */,
+				EFFCC8EC2E7D37DE004D4830 /* learnAppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EFFCC8C62E7D37DB004D4830 /* learnApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EFFCC8F52E7D37DE004D4830 /* Build configuration list for PBXNativeTarget "learnApp" */;
+			buildPhases = (
+				042B27516E42C4FB78994E68 /* [CP] Check Pods Manifest.lock */,
+				EFFCC8C32E7D37DB004D4830 /* Sources */,
+				EFFCC8C42E7D37DB004D4830 /* Frameworks */,
+				EFFCC8C52E7D37DB004D4830 /* Resources */,
+				EFD129042E84F7E9005C00D0 /* Embed Frameworks */,
+				4C7D73D4FE492D23B9A2B817 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				EFFCC8C92E7D37DB004D4830 /* learnApp */,
+			);
+			name = learnApp;
+			productName = learnApp;
+			productReference = EFFCC8C72E7D37DB004D4830 /* learnApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EFFCC8E12E7D37DE004D4830 /* learnAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EFFCC8FA2E7D37DE004D4830 /* Build configuration list for PBXNativeTarget "learnAppTests" */;
+			buildPhases = (
+				61B85284CFF8E5544F3C9E2B /* [CP] Check Pods Manifest.lock */,
+				EFFCC8DE2E7D37DE004D4830 /* Sources */,
+				EFFCC8DF2E7D37DE004D4830 /* Frameworks */,
+				EFFCC8E02E7D37DE004D4830 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EFFCC8E42E7D37DE004D4830 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				EFFCC8E52E7D37DE004D4830 /* learnAppTests */,
+			);
+			name = learnAppTests;
+			productName = learnAppTests;
+			productReference = EFFCC8E22E7D37DE004D4830 /* learnAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		EFFCC8EB2E7D37DE004D4830 /* learnAppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EFFCC8FD2E7D37DE004D4830 /* Build configuration list for PBXNativeTarget "learnAppUITests" */;
+			buildPhases = (
+				F12A47ABEDC78BF9CB1D28AD /* [CP] Check Pods Manifest.lock */,
+				EFFCC8E82E7D37DE004D4830 /* Sources */,
+				EFFCC8E92E7D37DE004D4830 /* Frameworks */,
+				EFFCC8EA2E7D37DE004D4830 /* Resources */,
+				F0B6FEDE4DCC7E88501555C0 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EFFCC8EE2E7D37DE004D4830 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				EFFCC8EF2E7D37DE004D4830 /* learnAppUITests */,
+			);
+			name = learnAppUITests;
+			productName = learnAppUITests;
+			productReference = EFFCC8EC2E7D37DE004D4830 /* learnAppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EFFCC8BF2E7D37DB004D4830 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					EFFCC8C62E7D37DB004D4830 = {
+						CreatedOnToolsVersion = 16.2;
+						LastSwiftMigration = 1620;
+					};
+					EFFCC8E12E7D37DE004D4830 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = EFFCC8C62E7D37DB004D4830;
+					};
+					EFFCC8EB2E7D37DE004D4830 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = EFFCC8C62E7D37DB004D4830;
+					};
+				};
+			};
+			buildConfigurationList = EFFCC8C22E7D37DB004D4830 /* Build configuration list for PBXProject "learnApp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				vi,
+			);
+			mainGroup = EFFCC8BE2E7D37DB004D4830;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = EFFCC8C82E7D37DB004D4830 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EFFCC8C62E7D37DB004D4830 /* learnApp */,
+				EFFCC8E12E7D37DE004D4830 /* learnAppTests */,
+				EFFCC8EB2E7D37DE004D4830 /* learnAppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EFFCC8C52E7D37DB004D4830 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EFFCC8E02E7D37DE004D4830 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EFFCC8EA2E7D37DE004D4830 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		042B27516E42C4FB78994E68 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-learnApp-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		4C7D73D4FE492D23B9A2B817 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-learnApp/Pods-learnApp-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-learnApp/Pods-learnApp-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-learnApp/Pods-learnApp-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		61B85284CFF8E5544F3C9E2B /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-learnAppTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		F0B6FEDE4DCC7E88501555C0 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-learnApp-learnAppUITests/Pods-learnApp-learnAppUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-learnApp-learnAppUITests/Pods-learnApp-learnAppUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-learnApp-learnAppUITests/Pods-learnApp-learnAppUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		F12A47ABEDC78BF9CB1D28AD /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-learnApp-learnAppUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EFFCC8C32E7D37DB004D4830 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EFFCC8DE2E7D37DE004D4830 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EFFCC8E82E7D37DE004D4830 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		EFFCC8E42E7D37DE004D4830 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EFFCC8C62E7D37DB004D4830 /* learnApp */;
+			targetProxy = EFFCC8E32E7D37DE004D4830 /* PBXContainerItemProxy */;
+		};
+		EFFCC8EE2E7D37DE004D4830 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EFFCC8C62E7D37DB004D4830 /* learnApp */;
+			targetProxy = EFFCC8ED2E7D37DE004D4830 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		EFFCC8F62E7D37DE004D4830 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2EF5F8AA012AAEA04C295ACA /* Pods-learnApp.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = learnApp/learnApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = learnApp/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cllview.learnApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "learnApp/Model/learnApp-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		EFFCC8F72E7D37DE004D4830 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FF8EE8C87148E4D44C46E30E /* Pods-learnApp.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = learnApp/learnApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = learnApp/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cllview.learnApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "learnApp/Model/learnApp-Bridging-Header.h";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		EFFCC8F82E7D37DE004D4830 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		EFFCC8F92E7D37DE004D4830 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		EFFCC8FB2E7D37DE004D4830 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D7C24A74ED037D1074D25D7A /* Pods-learnAppTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cllview.learnAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/learnApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/learnApp";
+			};
+			name = Debug;
+		};
+		EFFCC8FC2E7D37DE004D4830 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 22C2F668190EBD5773154913 /* Pods-learnAppTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cllview.learnAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/learnApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/learnApp";
+			};
+			name = Release;
+		};
+		EFFCC8FE2E7D37DE004D4830 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7843F56329A8FC6B9941ADBE /* Pods-learnApp-learnAppUITests.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cllview.learnAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = learnApp;
+			};
+			name = Debug;
+		};
+		EFFCC8FF2E7D37DE004D4830 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C0976354F0FB5E3986B9551E /* Pods-learnApp-learnAppUITests.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cllview.learnAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = learnApp;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		EFFCC8C22E7D37DB004D4830 /* Build configuration list for PBXProject "learnApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EFFCC8F82E7D37DE004D4830 /* Debug */,
+				EFFCC8F92E7D37DE004D4830 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EFFCC8F52E7D37DE004D4830 /* Build configuration list for PBXNativeTarget "learnApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EFFCC8F62E7D37DE004D4830 /* Debug */,
+				EFFCC8F72E7D37DE004D4830 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EFFCC8FA2E7D37DE004D4830 /* Build configuration list for PBXNativeTarget "learnAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EFFCC8FB2E7D37DE004D4830 /* Debug */,
+				EFFCC8FC2E7D37DE004D4830 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EFFCC8FD2E7D37DE004D4830 /* Build configuration list for PBXNativeTarget "learnAppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EFFCC8FE2E7D37DE004D4830 /* Debug */,
+				EFFCC8FF2E7D37DE004D4830 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EFFCC8BF2E7D37DB004D4830 /* Project object */;
+}

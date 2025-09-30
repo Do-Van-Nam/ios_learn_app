@@ -1,0 +1,6 @@
+framework module Pods_learnApp_learnAppUITests {
+  umbrella header "Pods-learnApp-learnAppUITests-umbrella.h"
+
+  export *
+  module * { export * }
+}

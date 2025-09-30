@@ -1,0 +1,6 @@
+framework module Pods_learnApp {
+  umbrella header "Pods-learnApp-umbrella.h"
+
+  export *
+  module * { export * }
+}

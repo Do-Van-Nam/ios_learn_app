@@ -1,0 +1,15 @@
+/* 
+  Localizable.strings
+  learnApp
+
+  Created by Ringme on 26/9/25.
+  
+*/
+"hello" = "Hello";
+"login_button" = "Login";
+"username"="Username";
+"password"="Passwork";
+"login"="Login";
+"signup"="Sign up";
+"save"="Lưu";
+"logout"="Đăng xuất";
