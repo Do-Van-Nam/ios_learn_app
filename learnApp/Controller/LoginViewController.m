@@ -10,14 +10,14 @@
 #import "../SceneDelegate.h"
 #import "HomeViewController.h"
 
-@interface LoginViewController ()
+@interface LoginViewController1 ()
 @property (nonatomic,strong) UITextField * userNameTextField;
 @property (nonatomic,strong) UITextField * passwordTextField;
 @property (nonatomic,strong) UIButton * loginBtn;
 @property (nonatomic,strong) UIButton * signUpBtn;
 @end
 
-@implementation LoginViewController
+@implementation LoginViewController1
 
 - (void)viewDidLoad {
     [super viewDidLoad];

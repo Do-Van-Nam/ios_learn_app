@@ -15,6 +15,7 @@
 @interface HomeViewController ()
 @property (nonatomic,strong) NSMutableArray * videos;
 @property (nonatomic,strong) UICollectionView * videoCollection;
+@property (nonatomic,strong) IBOutlet UILabel*testLb ;
 @end
 
 @implementation HomeViewController

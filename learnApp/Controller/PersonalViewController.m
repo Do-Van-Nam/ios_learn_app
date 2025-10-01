@@ -221,7 +221,7 @@
     SceneDelegate *sceneDelegate = (SceneDelegate *)windowScene.delegate;
     
     
-    UIViewController *loginVC = [[LoginViewController alloc] init];
+    UIViewController *loginVC = [[LoginViewController1 alloc] init];
     sceneDelegate.window.rootViewController = loginVC;
 }
 - (void)saveAction{

@@ -8,8 +8,12 @@
 #import "VideoCell.h"
 #import "../Model/Video+CoreDataProperties.h"
 #import <SDWebImage/SDWebImage.h>
+@interface VideoCell ()
+@property (nonatomic,strong) IBOutlet UILabel*testLb ;
 
+@end
 @implementation VideoCell
+
 -(instancetype)initWithFrame:(CGRect)frame{
     self = [super initWithFrame:frame];
     if (self) {

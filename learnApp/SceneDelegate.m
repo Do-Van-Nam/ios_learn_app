@@ -7,9 +7,10 @@
 
 #import "SceneDelegate.h"
 #import "Controller/SecondViewController.h"
-#import "Controller/LoginViewController.h"
+//#import "Controller/LoginViewController.h"
 #import "Controller/HomeViewController.h"
 #import "Controller/PersonalViewController.h"
+#import "Controller/ModuleLogin/LoginViewController.h"
 
 @interface SceneDelegate ()
 
@@ -27,7 +28,10 @@
         if (loggedIn) {
             self.window.rootViewController = [self createTabBarController];
         } else {
+            
+//            UIViewController *loginVC = [[LoginViewController alloc] init];
             UIViewController *loginVC = [[LoginViewController alloc] init];
+        
             self.window.rootViewController = loginVC;
         }
         
