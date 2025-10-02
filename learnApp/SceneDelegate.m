@@ -30,9 +30,15 @@
         } else {
             
 //            UIViewController *loginVC = [[LoginViewController alloc] init];
-            UIViewController *loginVC = [[LoginViewController alloc] init];
-        
-            self.window.rootViewController = loginVC;
+            //UIViewController *loginVC = [[LoginViewController alloc] init];
+            LoginViewController *loginVC = [[LoginViewController alloc] initWithNibName:@"LoginViewController" bundle:nil];
+                UINavigationController *navController = [[UINavigationController alloc] initWithRootViewController:loginVC];
+
+             
+            
+            self.window.rootViewController = navController;
+           
+            // self.window.rootViewController = loginVC;
         }
         
         [self.window makeKeyAndVisible];

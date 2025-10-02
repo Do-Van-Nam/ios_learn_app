@@ -8,7 +8,7 @@ target 'learnApp' do
   pod 'Firebase/Core'
   pod 'Firebase/Messaging'
   pod 'SDWebImage'
-
+  pod 'IQDropDownTextField'
   # Pods for learnApp
 
   target 'learnAppTests' do
