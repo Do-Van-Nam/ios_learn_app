@@ -59,7 +59,7 @@
     self.lbBod.text= @"Birth of date";
     self.lbPhone.text= @"Phone Number";
     self.lbPassword.text= @"Password";
-    self.lbHaveAAccount.text= @"Already have an account?";
+    self.lbHaveAAccount.text= @"Already have an account ?";
     [self.btnLogin setTitle:@"Register" forState:UIControlStateNormal];
     [self.btnSignUp setTitle:@"Login" forState:UIControlStateNormal];
     NSLog(@"da chay den set signup");
